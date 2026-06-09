@@ -1,0 +1,10 @@
+.gradle/
+build/
+.idea/
+*.iml
+out/
+target/
+.DS_Store
+StoreApp/db/
+StoreApp/product_images/*
+!StoreApp/product_images/.gitkeep
